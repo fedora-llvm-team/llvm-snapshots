@@ -28,7 +28,7 @@ copr==2.10
     #   copr-cli
 copr-cli==2.9
     # via -r requirements.txt.in
-coverage==7.17.5
+coverage==7.18.0
     # via -r requirements.txt.in
 cryptography==50.0.0
     # via
@@ -91,7 +91,7 @@ pandas==3.1.1
     # via -r requirements.txt.in
 pendulum==3.2.0
     # via tft-cli
-plotly==7.1.0
+plotly==7.2.0
     # via -r requirements.txt.in
 pluggy==1.7.0
     # via pytest
@@ -116,7 +116,7 @@ python-dateutil==4.0.0
     #   pendulum
 python-dotenv==1.2.2
     # via tft-cli
-regex==2026.11.23
+regex==2026.11.25
     # via -r requirements.txt.in
 requests==2.34.2
     # via
