@@ -41,7 +41,7 @@ defusedxml==0.7.1
     # via koji
 dynaconf==3.2.13
     # via tft-cli
-filelock==4.2.1
+filelock==4.3.0
     # via copr
 fnc==0.5.3
     # via -r requirements.txt.in
